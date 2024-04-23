@@ -1,0 +1,21 @@
+= 7EduPact – Revolutionising Education =
+
+7EduPact leverages blockchain and NFTs to redefine education, empowering learners financially while fostering skill development and community enrichment.
+
+== Unique Features ==
+
+1. *Financial Empowerment:* Earn NFTs as you learn, which can be traded or used for tuition fees.
+2. *Holistic Skill Development:* Gain essential skills beyond coding, earning NFTs for each completed module.
+3. *Transparent Academic Achievements:* Blockchain verifies credentials, supporting institutions and students.
+4. *Dynamic NFT Valuation:* NFTs are automatically minted based on course complexity and rarity.
+5. *Community Enrichment:* Participants contribute to a thriving tech ecosystem.
+6. *Shaping Education's Future:* Propose neglected subjects and promote digital literacy and entrepreneurship.
+7. *Core Values:* Guided by principles of empowerment, skill development, transparency, community, sustainability, innovation, and collaboration.
+
+== Deployment and Verification ==
+
+Smart contracts on Scroll Sepolia ensure efficient, sustainable transactions, with verification on Scroll Etherscan for transparency.
+
+== Join the Revolution ==
+
+7EduPact transforms education, offering a platform for learners, developers, and institutions to thrive in the digital age.
